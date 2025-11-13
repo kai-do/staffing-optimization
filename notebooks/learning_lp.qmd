@@ -1,0 +1,51 @@
+---
+title: "learning_lp"
+format: html
+---
+
+```{r}
+library(lpSolveAPI)
+library(tidyverse)
+
+```
+
+First, you create a new model object with m constraints and n decision variables.
+
+```{r}
+
+lp <- make.lp(3, 2)
+
+lp
+```
+
+After initializing a new model, you use the set accessor methods to define it. Define them columnwise. 
+
+$$
+\begin{aligned}
+\text{minimize:} \quad & -2x_1 - x_2 \\
+\text{subject to:} \quad 
+& x_1 + 3x_2 \le 4, \\
+& x_1 + x_2 \le 2, \\
+& 2x_1 \le 3.
+\end{aligned}
+$$
+
+
+```{r}
+
+# these are the column-wise coefficients of the constraining functions
+set.column(lp, 1, c(1, 1, 2))
+set.column(lp, 2, c(3, 3, 0))
+
+# these are the coefficients of the objective function
+set.objfn(lp, c(-2, -1))
+
+# this defines what type of inequality is being used
+set.constr.type(lp, rep("<=", 3)) 
+
+# these are the rhs values, the final column
+set.rhs(lp, c(4, 2, 3))
+
+lp
+
+```
