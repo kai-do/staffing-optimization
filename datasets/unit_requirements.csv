@@ -1,0 +1,18 @@
+﻿unit_type,staff_min,officer_min,engineer_min,ff_min,900_min,firefighter_probation_min,hazmat_min,helo_tech_min,medops_min,paramedic_min,technical_rescue_min,tiller_cert_min,training_division_min,truck_cert_min
+900,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+ARFF,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Engine ALS,3,1,1,1,0,0,0,0,0,1,0,0,0,0
+Engine ALS/MO,3,1,1,1,0,0,0,0,2,1,0,0,0,0
+Engine BLS,3,1,1,1,0,0,0,0,0,0,0,0,0,0
+Engine HM,3,1,1,1,0,0,3,0,0,0,0,0,0,0
+HazMat(1),1,0,0,1,0,0,1,0,0,0,0,0,0,0
+HazMat(2),2,0,0,2,0,0,2,0,0,0,0,0,0,0
+Med Unit,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Rescue(1),2,0,0,2,0,0,0,0,0,1,0,0,0,0
+Rescue(2),2,0,0,2,0,0,0,0,0,2,0,0,0,0
+Rescue/MO,2,0,0,2,0,0,0,0,1,1,0,0,0,0
+Squad,4,1,1,2,0,0,0,0,0,0,3,0,0,0
+Tiller,4,1,2,1,0,0,0,0,0,0,0,2,0,0
+Tiller HM,4,1,2,1,0,0,2,0,0,0,0,2,0,0
+Truck,3,1,1,1,0,0,0,0,0,0,0,0,0,0
+Truck HM,3,1,1,1,0,0,2,0,0,0,0,0,0,0
